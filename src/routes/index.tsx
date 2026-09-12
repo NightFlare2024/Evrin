@@ -1,3 +1,4 @@
+```tsx
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import {
@@ -1026,11 +1027,11 @@ function QuoteSection() {
               info@evrinengg.com
             </a>
             <a
-              href="tel:+17372311654"
+              href="#"
               className="group inline-flex items-center gap-3 border border-white/60 px-8 py-5 text-xs font-semibold uppercase tracking-[0.3em] text-white transition hover:bg-white hover:text-black"
             >
               <Phone className="h-4 w-4" />
-              +1 (737) 231-1654
+              {" "}
             </a>
           </div>
         </Reveal>
@@ -1061,7 +1062,7 @@ function Contact() {
         <div className="space-y-px overflow-hidden rounded-2xl border border-white/10">
           {[
             { Icon: MapPin, label: "Address", value: "558 Wilson Avenue, Plano, Texas 75074" },
-            { Icon: Phone, label: "Phone", value: "(737) 231-1654", href: "tel:+17372311654" },
+            { Icon: Phone, label: "Phone", value: "", href: "#" },
             { Icon: Mail, label: "Email", value: "info@evrinengg.com", href: "mailto:info@evrinengg.com" },
             { Icon: Clock, label: "Hours", value: "Mon – Fri · 8:00 AM – 6:00 PM" },
           ].map(({ Icon, label, value, href }, i) => (
@@ -1128,8 +1129,8 @@ function Footer() {
           <ul className="space-y-3 text-sm text-white/70">
             <li>558 Wilson Ave, Plano, TX</li>
             <li>
-              <a href="tel:+17372311654" className="hover:text-white">
-                (737) 231-1654
+              <a href="#" className="hover:text-white">
+                {" "}
               </a>
             </li>
             <li>
@@ -1147,3 +1148,4 @@ function Footer() {
     </footer>
   );
 }
+```
