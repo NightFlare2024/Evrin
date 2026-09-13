@@ -1128,9 +1128,9 @@ function Footer() {
           <ul className="space-y-3 text-sm text-white/70">
             <li>558 Wilson Ave, Plano, TX</li>
             <li>
-              <a href="tel:+17372311654" className="hover:text-white">
-                ‪(214) 814-2673‬
-              </a>
+              <a href="tel:+12148142673" className="hover:text-white">
+             (214) 814-2673
+             </a>
             </li>
             <li>
               <a href="mailto:info@evrinengg.com" className="hover:text-white">
